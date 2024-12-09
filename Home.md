@@ -30,7 +30,7 @@ Second Week.
 
      we would also do that for the player too. 
 
-     Finally we will add Ui such as healthbars and collectible. which are maybe fruits that grants the player health when it comes in contact with the fruit. 
+     Finally we will add Ui such as health bars and collectible. which are maybe fruits that grants the player health when it comes in contact with the fruit. 
 
 
 Final Week 
